@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>ma.youhad</groupId>
-    <artifactId>event_driven_architecture_spring_cloud_streams_kafka_kafka_streams</artifactId>
+    <artifactId>event_driven_architecture</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>event_driven_architecture_spring_cloud_streams__kafka__kafka_streams</name>
-    <description>event_driven_architecture_spring_cloud_streams__kafka__kafka_streams</description>
+    <name>event_driven_architecture</name>
+    <description>event_driven_architecture</description>
     <url/>
     <licenses>
         <license/>

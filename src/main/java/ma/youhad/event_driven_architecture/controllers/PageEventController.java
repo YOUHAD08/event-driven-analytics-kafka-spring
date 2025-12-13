@@ -1,6 +1,6 @@
-package ma.youhad.event_driven_architecture_spring_cloud_streams__kafka__kafka_streams.controllers;
+package ma.youhad.event_driven_architecture.controllers;
 
-import ma.youhad.event_driven_architecture_spring_cloud_streams__kafka__kafka_streams.events.PageEvent;
+import ma.youhad.event_driven_architecture.events.PageEvent;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cloud.stream.function.StreamBridge;
 import org.springframework.web.bind.annotation.GetMapping;
