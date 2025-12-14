@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 import java.util.function.Consumer;
 
 
-@Configuration
+@Component
 public class PageEventConsumer {
 
     @Bean
